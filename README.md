@@ -1,6 +1,6 @@
 # 🚲 Toronto Bike Share Analytics
 
-Updated: 2026-12-01 02:28 (Toronto Time)
+Updated: 2026-12-08 00:31 (Toronto Time)
 
 ## 🖥️ Live Dashboard
 View the interactive dashboard with the full history of bike availability: [https://bryanpaget.github.io/toronto-bikeshare/](https://bryanpaget.github.io/toronto-bikeshare/)
@@ -8,49 +8,49 @@ View the interactive dashboard with the full history of bike availability: [http
 ## 📊 System Overview
 | Metric | Value | Change |
 |--------|-------|--------|
-| **Total bikes available** | 7,932 | -108 |
-| **Total docks available** | 11,697 | +150 |
-| **System utilization rate** | 40.4% | -0.6% |
-| **Active stations** | 1078/1078 (100%) | +4 |
-| **Average bikes per station** | 7.4 | -0 |
+| **Total bikes available** | 6,919 | -1,013 |
+| **Total docks available** | 12,466 | +769 |
+| **System utilization rate** | 35.7% | -4.7% |
+| **Active stations** | 1080/1080 (100%) | +2 |
+| **Average bikes per station** | 6.4 | -1 |
 | **Median station capacity** | 17 | - |
-| **Empty stations** | 192 (17.8%) | +28 |
-| **Full stations** | 64 (5.9%) | +5 |
+| **Empty stations** | 230 (21.3%) | +38 |
+| **Full stations** | 56 (5.2%) | -8 |
 
 ## 🏆 Top 10 Stations by Bike Availability
 | Station | Bikes Available | Capacity |
 |---------|-----------------|----------|
-| Humber Bay Shores Park / Marine Parade Dr | 61 | 63 |
-| Toronto Inukshuk Park | 59 | 87 |
+| Humber Bay Shores Park / Marine Parade Dr | 62 | 63 |
+| Atlantic Ave / Liberty St | 56 | 59 |
+| Bay St / Albert St | 54 | 63 |
 | King St E / Church St | 51 | 55 |
-| Atlantic Ave / Liberty St | 49 | 59 |
-| Queens Quay E / Lower Jarvis St  | 46 | 48 |
-| Bay St / Albert St | 43 | 63 |
-| Woodbine Ave / Lake Shore Blvd E | 42 | 43 |
-| 144 Harrison St | 41 | 51 |
-| Temperance St Station | 40 | 55 |
-| Alton Ave / Dundas St E (Greenwood Park) | 40 | 42 |
+| Toronto Inukshuk Park | 51 | 87 |
+| York St / Queens Quay W | 45 | 57 |
+| Kewbeach Ave / Kenilworth Ave | 45 | 61 |
+| Frederick St / King St E | 45 | 47 |
+| Temperance St Station | 44 | 55 |
+| Queens Quay E / Lower Jarvis St  | 43 | 48 |
 
 ## 🏆 Top 10 Stations by Dock Availability
 | Station | Docks Available | Capacity |
 |---------|-----------------|----------|
-| Simcoe St / Pullan Pl | 57 | 79 |
-| Wellington St W / Bay St | 44 | 55 |
-| Bloor St W / Manning Ave - SMART | 40 | 42 |
+| Simcoe St / Pullan Pl | 53 | 79 |
+| Queen St W / Ossington Ave | 41 | 43 |
+| Wellington St W / Bay St | 41 | 55 |
 | Bay St / Dundas St W | 40 | 55 |
-| Kewbeach Ave / Kenilworth Ave | 39 | 61 |
-| Bathurst St / Dundas St W | 38 | 41 |
-| Huron St / Harbord St | 38 | 39 |
+| Bloor St W / Manning Ave - SMART | 39 | 42 |
 | Cherry Beach | 38 | 49 |
-| Spadina Ave / Harbord St - SMART | 36 | 36 |
-| St. George St / Willcocks St | 35 | 35 |
+| Dundas St W / Crawford St | 37 | 47 |
+| 285 Victoria St | 37 | 38 |
+| Bond St / Queen St E | 36 | 37 |
+| 439 Sherbourne St | 36 | 47 |
 
 ## 📊 Station Status Distribution
 | Status     | Number of Stations |
 |------------|-------------------:|
-| Empty      | 192 |
-| Full       | 63 |
-| Available  | 823 |
+| Empty      | 230 |
+| Full       | 56 |
+| Available  | 794 |
 
 ## 📍 Bike Locations
 ![Bike Locations](docs/plots/location_plot.png)
@@ -79,8 +79,8 @@ The data is collected from the Toronto Bike Share GBFS API at a single point in 
 
 ### Statistical Notes
 - The distribution of bikes across stations follows a right-skewed distribution
-- The mean availability is 35.6% with a standard deviation of 32.5%
-- The system is currently operating at 40% capacity
+- The mean availability is 30.6% with a standard deviation of 31.6%
+- The system is currently operating at 36% capacity
 
 ## ℹ️ Data Source
 Data is sourced from the [Toronto Bike Share GBFS API](https://tor.publicbikesystem.net/ube/gbfs/v1/en/station_status)
@@ -130,11 +130,7 @@ Based on upcoming events and historical patterns, here are the predicted changes
 ### 📈 High Demand Predictions (Add Bikes)
 | Station | Predicted Increase | Event Impact | Associated Event |
 |---------|-------------------|--------------|------------------|
-| Simcoe St / Pullan Pl | +30% | Sports Event | Police arrest, release 84 at Toronto event allegedly organized by terrorist entity |
-| Humber Bay Shores Park / Marine Parade Dr | +28% | Sports Event | General prediction |
-| Bay St / Albert St | +20% | Concert | Police arrest, release 84 at Toronto event allegedly organized by terrorist entity |
-| Toronto Inukshuk Park | +15% | Art/Cultural Event | Police arrest, release 84 at Toronto event allegedly organized by terrorist entity |
-| Kewbeach Ave / Kenilworth Ave | +12% | Art/Cultural Event | General prediction |
+| Simcoe St / Pullan Pl | +30% | Sports Event | Carney won’t say if he will attend Indian PM Narendra Modi’s rally in Toronto |
 
 ### 📉 No Low Demand Predictions
 No stations are predicted to have significantly decreased demand based on upcoming events.
@@ -142,13 +138,11 @@ No stations are predicted to have significantly decreased demand based on upcomi
 ### 📅 Upcoming Events Influencing Predictions
 | Event | Date | Description | Recommended Action |
 |-------|------|-------------|-------------------|
-| [Police arrest, release 84 at Toronto event allegedly organized by terrorist entity](https://www.narcity.com/toronto/police-arrest-84-at-event-linked-to-masar-badil) | 2026-12-01 | Toronto police said they arrested and then rele... | Increase bikes nearby |
-| [American singer who botched O Canada redeems herself at Toronto Maple Leafs game](https://www.blogto.com/sports_play/2026/11/botched-anthem-singer-redeems-toronto-maple-leafs/) | 2026-12-02 | Do you believe in second chances? The Toronto M... | Increase bikes nearby |
-| [Jazz Chisholm Jr. was already on his way to Toronto when the Blue Jays came calling](https://www.blogto.com/sports_play/2026/11/jazz-chisholm-jr-toronto-blue-jays-called/) | 2026-12-01 | It was never the plan for the Toronto Blue Jays... | Increase bikes nearby |
-| [The cast of 'Heated Rivalry' just had dinner at this Toronto restaurant](https://www.blogto.com/eat_drink/2026/11/cast-heated-rivalry-toronto-restaurant/) | 2026-12-01 | It's no secret that Crave original phenomenon "... | Increase bikes nearby |
-| [Thoughtful Toronto gifts for the person who is impossible to shop for](https://www.blogto.com/fashion_style/2026/11/toronto-gift-guide-impossible-to-shop/) | 2026-12-01 | There's always that one person who is nearly im... | Increase bikes nearby |
+| [Carney won’t say if he will attend Indian PM Narendra Modi’s rally in Toronto](https://www.narcity.com/toronto/carney-won-t-say-if-he-will-attend-modi-rally) | 2026-12-08 | Prime Minister Mark Carney isn’t saying whether... | Monitor usage |
+| [Disgraced ex-Toronto Raptors player confesses he gambled an estimated $500 million](https://www.blogto.com/sports_play/2026/12/ex-toronto-raptor-gambled-500-million/) | 2026-12-08 | Former Toronto Raptors forward Jontay Porter is... | Increase bikes nearby |
+| [Huge party inspired by Netflix's hottest new show coming to Toronto this week](https://www.blogto.com/radar/2026/12/the-body-netflix-toronto-party/) | 2026-12-08 | If you haven't been living under a rock lately,... | Increase bikes nearby |
 
-*Last updated: 2026-12-01 07:30 (Toronto Time)*
+*Last updated: 2026-12-08 05:31 (Toronto Time)*
 *Model confidence: Based on historical patterns and upcoming events from multiple RSS feeds (Narcity Toronto, View The Vibe, YYZ Deals).*
-*Events analyzed: Police arrest, release 84 at Toronto event allegedly organized by terrorist entity, American singer who botched O Canada redeems herself at Toronto Maple Leafs game, Jazz Chisholm Jr. was already on his way to Toronto when the Blue Jays came calling.... Stations near events receive adjusted predictions.*
+*Events analyzed: Carney won’t say if he will attend Indian PM Narendra Modi’s rally in Toronto, Disgraced ex-Toronto Raptors player confesses he gambled an estimated $500 million, Huge party inspired by Netflix's hottest new show coming to Toronto this week. Stations near events receive adjusted predictions.*
 

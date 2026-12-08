@@ -1,6 +1,4 @@
 "station_id","station_name","predicted_demand_change_pct","recommended_action","confidence_level","event_impact","prediction_date"
-"7569","Toronto Inukshuk Park",15,"ADD_BIKES",0.7,"Art/Cultural Event",2026-12-01 07:30:09.955498
-"7928","Simcoe St / Pullan Pl",30,"ADD_BIKES",0.8,"Sports Event",2026-12-01 07:30:09.955498
-"7021","Bay St / Albert St",20,"ADD_BIKES",0.8,"Concert",2026-12-01 07:30:09.955498
-"7514","Humber Bay Shores Park / Marine Parade Dr",28,"ADD_BIKES",0.8,"Sports Event",2026-12-01 07:30:09.955498
-"7365","Kewbeach Ave / Kenilworth Ave",12,"ADD_BIKES",0.7,"Art/Cultural Event",2026-12-01 07:30:09.955498
+"7569","Toronto Inukshuk Park",0,"NO_CHANGE",0.6,"Other",2026-12-08 05:31:36.277535
+"7928","Simcoe St / Pullan Pl",30,"ADD_BIKES",0.8,"Sports Event",2026-12-08 05:31:36.277535
+"7021","Bay St / Albert St",10,"ADD_BIKES",0.7,"Art/Cultural Event",2026-12-08 05:31:36.277535
