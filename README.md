@@ -1,6 +1,6 @@
 # 🚲 Toronto Bike Share Analytics
 
-Updated: 2026-12-08 00:31 (Toronto Time)
+Updated: 2026-12-15 08:06 (Toronto Time)
 
 ## 🖥️ Live Dashboard
 View the interactive dashboard with the full history of bike availability: [https://bryanpaget.github.io/toronto-bikeshare/](https://bryanpaget.github.io/toronto-bikeshare/)
@@ -8,49 +8,49 @@ View the interactive dashboard with the full history of bike availability: [http
 ## 📊 System Overview
 | Metric | Value | Change |
 |--------|-------|--------|
-| **Total bikes available** | 6,919 | -1,013 |
-| **Total docks available** | 12,466 | +769 |
-| **System utilization rate** | 35.7% | -4.7% |
-| **Active stations** | 1080/1080 (100%) | +2 |
-| **Average bikes per station** | 6.4 | -1 |
+| **Total bikes available** | 6,096 | -823 |
+| **Total docks available** | 13,592 | +1,126 |
+| **System utilization rate** | 31% | -4.7% |
+| **Active stations** | 1084/1084 (100%) | +4 |
+| **Average bikes per station** | 5.6 | -1 |
 | **Median station capacity** | 17 | - |
-| **Empty stations** | 230 (21.3%) | +38 |
-| **Full stations** | 56 (5.2%) | -8 |
+| **Empty stations** | 268 (24.7%) | +38 |
+| **Full stations** | 30 (2.8%) | -26 |
 
 ## 🏆 Top 10 Stations by Bike Availability
 | Station | Bikes Available | Capacity |
 |---------|-----------------|----------|
-| Humber Bay Shores Park / Marine Parade Dr | 62 | 63 |
-| Atlantic Ave / Liberty St | 56 | 59 |
-| Bay St / Albert St | 54 | 63 |
-| King St E / Church St | 51 | 55 |
-| Toronto Inukshuk Park | 51 | 87 |
-| York St / Queens Quay W | 45 | 57 |
-| Kewbeach Ave / Kenilworth Ave | 45 | 61 |
-| Frederick St / King St E | 45 | 47 |
-| Temperance St Station | 44 | 55 |
-| Queens Quay E / Lower Jarvis St  | 43 | 48 |
+| Kewbeach Ave / Kenilworth Ave | 60 | 61 |
+| Humber Bay Shores Park / Marine Parade Dr | 56 | 63 |
+| Atlantic Ave / Liberty St | 49 | 59 |
+| King St E / Church St | 46 | 54 |
+| Front St W / Yonge St (Hockey Hall of Fame) | 42 | 47 |
+| Alton Ave / Dundas St E (Greenwood Park) | 41 | 42 |
+| Queen St W / Ossington Ave | 39 | 43 |
+| Toronto Inukshuk Park | 38 | 87 |
+| Wellington St W / Bay St | 37 | 54 |
+| Bremner Blvd / Rees St | 36 | 49 |
 
 ## 🏆 Top 10 Stations by Dock Availability
 | Station | Docks Available | Capacity |
 |---------|-----------------|----------|
-| Simcoe St / Pullan Pl | 53 | 79 |
-| Queen St W / Ossington Ave | 41 | 43 |
-| Wellington St W / Bay St | 41 | 55 |
-| Bay St / Dundas St W | 40 | 55 |
-| Bloor St W / Manning Ave - SMART | 39 | 42 |
-| Cherry Beach | 38 | 49 |
-| Dundas St W / Crawford St | 37 | 47 |
-| 285 Victoria St | 37 | 38 |
-| Bond St / Queen St E | 36 | 37 |
-| 439 Sherbourne St | 36 | 47 |
+| Simcoe St / Pullan Pl | 74 | 79 |
+| Bay St / Albert St | 51 | 63 |
+| Toronto Inukshuk Park | 46 | 87 |
+| Dundas St W / Crawford St | 44 | 47 |
+| Cherry Beach | 44 | 49 |
+| 265 Armadale Ave | 43 | 45 |
+| Bloor St W / Manning Ave - SMART | 41 | 42 |
+| 2700 Eglinton Ave W | 41 | 43 |
+| Bay St / Dundas St W | 38 | 55 |
+| 3220 Bloor St W | 38 | 39 |
 
 ## 📊 Station Status Distribution
 | Status     | Number of Stations |
 |------------|-------------------:|
-| Empty      | 230 |
-| Full       | 56 |
-| Available  | 794 |
+| Empty      | 268 |
+| Full       | 28 |
+| Available  | 788 |
 
 ## 📍 Bike Locations
 ![Bike Locations](docs/plots/location_plot.png)
@@ -79,8 +79,8 @@ The data is collected from the Toronto Bike Share GBFS API at a single point in 
 
 ### Statistical Notes
 - The distribution of bikes across stations follows a right-skewed distribution
-- The mean availability is 30.6% with a standard deviation of 31.6%
-- The system is currently operating at 36% capacity
+- The mean availability is 27.2% with a standard deviation of 30.1%
+- The system is currently operating at 31% capacity
 
 ## ℹ️ Data Source
 Data is sourced from the [Toronto Bike Share GBFS API](https://tor.publicbikesystem.net/ube/gbfs/v1/en/station_status)
@@ -130,7 +130,9 @@ Based on upcoming events and historical patterns, here are the predicted changes
 ### 📈 High Demand Predictions (Add Bikes)
 | Station | Predicted Increase | Event Impact | Associated Event |
 |---------|-------------------|--------------|------------------|
-| Simcoe St / Pullan Pl | +30% | Sports Event | Carney won’t say if he will attend Indian PM Narendra Modi’s rally in Toronto |
+| Simcoe St / Pullan Pl | +30% | Concert | Internet star Trisha Paytas raves about Tim Hortons during visit to Ontario |
+| Bay St / Albert St | +20% | Concert | Internet star Trisha Paytas raves about Tim Hortons during visit to Ontario |
+| Toronto Inukshuk Park | +15% | Art/Cultural Event | Internet star Trisha Paytas raves about Tim Hortons during visit to Ontario |
 
 ### 📉 No Low Demand Predictions
 No stations are predicted to have significantly decreased demand based on upcoming events.
@@ -138,11 +140,11 @@ No stations are predicted to have significantly decreased demand based on upcomi
 ### 📅 Upcoming Events Influencing Predictions
 | Event | Date | Description | Recommended Action |
 |-------|------|-------------|-------------------|
-| [Carney won’t say if he will attend Indian PM Narendra Modi’s rally in Toronto](https://www.narcity.com/toronto/carney-won-t-say-if-he-will-attend-modi-rally) | 2026-12-08 | Prime Minister Mark Carney isn’t saying whether... | Monitor usage |
-| [Disgraced ex-Toronto Raptors player confesses he gambled an estimated $500 million](https://www.blogto.com/sports_play/2026/12/ex-toronto-raptor-gambled-500-million/) | 2026-12-08 | Former Toronto Raptors forward Jontay Porter is... | Increase bikes nearby |
-| [Huge party inspired by Netflix's hottest new show coming to Toronto this week](https://www.blogto.com/radar/2026/12/the-body-netflix-toronto-party/) | 2026-12-08 | If you haven't been living under a rock lately,... | Increase bikes nearby |
+| [Internet star Trisha Paytas raves about Tim Hortons during visit to Ontario](https://www.blogto.com/eat_drink/2026/12/trisha-paytas-raves-tim-hortons-ontario/) | 2026-12-15 | Trisha Paytas was back in Canada this weekend, ... | Increase bikes nearby |
+| [Sephora Canada helped Canadians drop holiday hints across the country](https://www.blogto.com/fashion_style/2026/12/sephora-canada-gift-hints/) | 2026-12-15 | Holiday gift shopping for your friends and fami... | Increase bikes nearby |
+| [New Toronto Blue Jays star Chisholm Jr. already injured before ever suiting up](https://www.blogto.com/sports_play/2026/12/toronto-blue-jays-chisholm-jr-injured/) | 2026-12-15 | Jazz Chisholm Jr. has been with the Toronto Blu... | Increase bikes nearby |
 
-*Last updated: 2026-12-08 05:31 (Toronto Time)*
+*Last updated: 2026-12-15 13:08 (Toronto Time)*
 *Model confidence: Based on historical patterns and upcoming events from multiple RSS feeds (Narcity Toronto, View The Vibe, YYZ Deals).*
-*Events analyzed: Carney won’t say if he will attend Indian PM Narendra Modi’s rally in Toronto, Disgraced ex-Toronto Raptors player confesses he gambled an estimated $500 million, Huge party inspired by Netflix's hottest new show coming to Toronto this week. Stations near events receive adjusted predictions.*
+*Events analyzed: Internet star Trisha Paytas raves about Tim Hortons during visit to Ontario, Sephora Canada helped Canadians drop holiday hints across the country, New Toronto Blue Jays star Chisholm Jr. already injured before ever suiting up. Stations near events receive adjusted predictions.*
 
