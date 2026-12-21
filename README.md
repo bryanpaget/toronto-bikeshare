@@ -1,6 +1,6 @@
 # 🚲 Toronto Bike Share Analytics
 
-Updated: 2026-12-15 08:06 (Toronto Time)
+Updated: 2026-12-21 18:23 (Toronto Time)
 
 ## 🖥️ Live Dashboard
 View the interactive dashboard with the full history of bike availability: [https://bryanpaget.github.io/toronto-bikeshare/](https://bryanpaget.github.io/toronto-bikeshare/)
@@ -8,49 +8,49 @@ View the interactive dashboard with the full history of bike availability: [http
 ## 📊 System Overview
 | Metric | Value | Change |
 |--------|-------|--------|
-| **Total bikes available** | 6,096 | -823 |
-| **Total docks available** | 13,592 | +1,126 |
-| **System utilization rate** | 31% | -4.7% |
-| **Active stations** | 1084/1084 (100%) | +4 |
-| **Average bikes per station** | 5.6 | -1 |
+| **Total bikes available** | 6,024 | -72 |
+| **Total docks available** | 14,084 | +492 |
+| **System utilization rate** | 30% | -1.0% |
+| **Active stations** | 1088/1088 (100%) | +4 |
+| **Average bikes per station** | 5.5 | -0 |
 | **Median station capacity** | 17 | - |
-| **Empty stations** | 268 (24.7%) | +38 |
-| **Full stations** | 30 (2.8%) | -26 |
+| **Empty stations** | 258 (23.7%) | -10 |
+| **Full stations** | 40 (3.7%) | +10 |
 
 ## 🏆 Top 10 Stations by Bike Availability
 | Station | Bikes Available | Capacity |
 |---------|-----------------|----------|
-| Kewbeach Ave / Kenilworth Ave | 60 | 61 |
-| Humber Bay Shores Park / Marine Parade Dr | 56 | 63 |
-| Atlantic Ave / Liberty St | 49 | 59 |
-| King St E / Church St | 46 | 54 |
-| Front St W / Yonge St (Hockey Hall of Fame) | 42 | 47 |
-| Alton Ave / Dundas St E (Greenwood Park) | 41 | 42 |
-| Queen St W / Ossington Ave | 39 | 43 |
-| Toronto Inukshuk Park | 38 | 87 |
-| Wellington St W / Bay St | 37 | 54 |
-| Bremner Blvd / Rees St | 36 | 49 |
+| King St E / Church St | 52 | 55 |
+| Bay St / Albert St | 51 | 63 |
+| Temperance St Station | 44 | 55 |
+| York St / Queens Quay W | 43 | 57 |
+| Queens Quay E / Lower Jarvis St  | 41 | 48 |
+| Kewbeach Ave / Kenilworth Ave | 40 | 61 |
+| Alton Ave / Dundas St E (Greenwood Park) | 37 | 42 |
+| Hanna Ave / Liberty St | 35 | 35 |
+| Phoebe St / Spadina Ave | 33 | 33 |
+| Union Station | 32 | 43 |
 
 ## 🏆 Top 10 Stations by Dock Availability
 | Station | Docks Available | Capacity |
 |---------|-----------------|----------|
-| Simcoe St / Pullan Pl | 74 | 79 |
-| Bay St / Albert St | 51 | 63 |
-| Toronto Inukshuk Park | 46 | 87 |
-| Dundas St W / Crawford St | 44 | 47 |
-| Cherry Beach | 44 | 49 |
+| Simcoe St / Pullan Pl | 77 | 79 |
+| Toronto Inukshuk Park | 55 | 87 |
+| Humber Bay Shores Park / Marine Parade Dr | 51 | 63 |
+| Cherry Beach | 47 | 49 |
+| 144 Harrison St | 46 | 51 |
+| Dundas St W / Crawford St | 43 | 46 |
 | 265 Armadale Ave | 43 | 45 |
-| Bloor St W / Manning Ave - SMART | 41 | 42 |
+| 800 Fleet St (South) | 43 | 43 |
+| Bathurst St / Dundas St W | 41 | 41 |
 | 2700 Eglinton Ave W | 41 | 43 |
-| Bay St / Dundas St W | 38 | 55 |
-| 3220 Bloor St W | 38 | 39 |
 
 ## 📊 Station Status Distribution
 | Status     | Number of Stations |
 |------------|-------------------:|
-| Empty      | 268 |
-| Full       | 28 |
-| Available  | 788 |
+| Empty      | 258 |
+| Full       | 39 |
+| Available  | 791 |
 
 ## 📍 Bike Locations
 ![Bike Locations](docs/plots/location_plot.png)
@@ -79,8 +79,8 @@ The data is collected from the Toronto Bike Share GBFS API at a single point in 
 
 ### Statistical Notes
 - The distribution of bikes across stations follows a right-skewed distribution
-- The mean availability is 27.2% with a standard deviation of 30.1%
-- The system is currently operating at 31% capacity
+- The mean availability is 27.3% with a standard deviation of 29.9%
+- The system is currently operating at 30% capacity
 
 ## ℹ️ Data Source
 Data is sourced from the [Toronto Bike Share GBFS API](https://tor.publicbikesystem.net/ube/gbfs/v1/en/station_status)
@@ -130,9 +130,8 @@ Based on upcoming events and historical patterns, here are the predicted changes
 ### 📈 High Demand Predictions (Add Bikes)
 | Station | Predicted Increase | Event Impact | Associated Event |
 |---------|-------------------|--------------|------------------|
-| Simcoe St / Pullan Pl | +30% | Concert | Internet star Trisha Paytas raves about Tim Hortons during visit to Ontario |
-| Bay St / Albert St | +20% | Concert | Internet star Trisha Paytas raves about Tim Hortons during visit to Ontario |
-| Toronto Inukshuk Park | +15% | Art/Cultural Event | Internet star Trisha Paytas raves about Tim Hortons during visit to Ontario |
+| Simcoe St / Pullan Pl | +30% | Sports Event | Toronto Raptor discovers eating food before games actually helps you play well |
+| Toronto Inukshuk Park | +25% | Sports Event | Toronto Raptor discovers eating food before games actually helps you play well |
 
 ### 📉 No Low Demand Predictions
 No stations are predicted to have significantly decreased demand based on upcoming events.
@@ -140,11 +139,10 @@ No stations are predicted to have significantly decreased demand based on upcomi
 ### 📅 Upcoming Events Influencing Predictions
 | Event | Date | Description | Recommended Action |
 |-------|------|-------------|-------------------|
-| [Internet star Trisha Paytas raves about Tim Hortons during visit to Ontario](https://www.blogto.com/eat_drink/2026/12/trisha-paytas-raves-tim-hortons-ontario/) | 2026-12-15 | Trisha Paytas was back in Canada this weekend, ... | Increase bikes nearby |
-| [Sephora Canada helped Canadians drop holiday hints across the country](https://www.blogto.com/fashion_style/2026/12/sephora-canada-gift-hints/) | 2026-12-15 | Holiday gift shopping for your friends and fami... | Increase bikes nearby |
-| [New Toronto Blue Jays star Chisholm Jr. already injured before ever suiting up](https://www.blogto.com/sports_play/2026/12/toronto-blue-jays-chisholm-jr-injured/) | 2026-12-15 | Jazz Chisholm Jr. has been with the Toronto Blu... | Increase bikes nearby |
+| [Toronto Raptor discovers eating food before games actually helps you play well](https://www.blogto.com/sports_play/2026/12/toronto-raptors-player-meal-change-play/) | 2026-12-22 | The Toronto Raptors have won back-to-back games... | Increase bikes nearby |
+| [Fred VanVleet shares huge compliment to injury-riddled Toronto Raptors](https://www.blogto.com/sports_play/2026/12/vanvleet-compliment-injury-toronto-raptors/) | 2026-12-22 | Even though injuries have sidelined several of ... | Increase bikes nearby |
 
-*Last updated: 2026-12-15 13:08 (Toronto Time)*
+*Last updated: 2026-12-21 23:24 (Toronto Time)*
 *Model confidence: Based on historical patterns and upcoming events from multiple RSS feeds (Narcity Toronto, View The Vibe, YYZ Deals).*
-*Events analyzed: Internet star Trisha Paytas raves about Tim Hortons during visit to Ontario, Sephora Canada helped Canadians drop holiday hints across the country, New Toronto Blue Jays star Chisholm Jr. already injured before ever suiting up. Stations near events receive adjusted predictions.*
+*Events analyzed: Toronto Raptor discovers eating food before games actually helps you play well, Fred VanVleet shares huge compliment to injury-riddled Toronto Raptors. Stations near events receive adjusted predictions.*
 
