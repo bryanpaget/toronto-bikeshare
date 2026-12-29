@@ -1,3 +1,4 @@
 "station_id","station_name","predicted_demand_change_pct","recommended_action","confidence_level","event_impact","prediction_date"
-"7569","Toronto Inukshuk Park",25,"ADD_BIKES",0.8,"Sports Event",2026-12-21 23:24:29.975734
-"7928","Simcoe St / Pullan Pl",30,"ADD_BIKES",0.8,"Sports Event",2026-12-21 23:24:29.975734
+"7569","Toronto Inukshuk Park",-5,"NO_CHANGE",0.5,"News/Info",2026-12-29 00:52:14.923901
+"7928","Simcoe St / Pullan Pl",30,"ADD_BIKES",0.8,"Sports Event",2026-12-29 00:52:14.923901
+"7021","Bay St / Albert St",-10,"NO_CHANGE",0.5,"News/Info",2026-12-29 00:52:14.923901
