@@ -1,6 +1,6 @@
 # 🚲 Toronto Bike Share Analytics
 
-Updated: 2026-12-21 18:23 (Toronto Time)
+Updated: 2026-12-28 19:51 (Toronto Time)
 
 ## 🖥️ Live Dashboard
 View the interactive dashboard with the full history of bike availability: [https://bryanpaget.github.io/toronto-bikeshare/](https://bryanpaget.github.io/toronto-bikeshare/)
@@ -8,49 +8,49 @@ View the interactive dashboard with the full history of bike availability: [http
 ## 📊 System Overview
 | Metric | Value | Change |
 |--------|-------|--------|
-| **Total bikes available** | 6,024 | -72 |
-| **Total docks available** | 14,084 | +492 |
-| **System utilization rate** | 30% | -1.0% |
-| **Active stations** | 1088/1088 (100%) | +4 |
-| **Average bikes per station** | 5.5 | -0 |
+| **Total bikes available** | 6,319 | +295 |
+| **Total docks available** | 14,253 | +169 |
+| **System utilization rate** | 30.7% | +0.8% |
+| **Active stations** | 1091/1091 (100%) | +3 |
+| **Average bikes per station** | 5.8 | +0 |
 | **Median station capacity** | 17 | - |
-| **Empty stations** | 258 (23.7%) | -10 |
-| **Full stations** | 40 (3.7%) | +10 |
+| **Empty stations** | 73 (6.7%) | -185 |
+| **Full stations** | 13 (1.2%) | -27 |
 
 ## 🏆 Top 10 Stations by Bike Availability
 | Station | Bikes Available | Capacity |
 |---------|-----------------|----------|
-| King St E / Church St | 52 | 55 |
-| Bay St / Albert St | 51 | 63 |
-| Temperance St Station | 44 | 55 |
-| York St / Queens Quay W | 43 | 57 |
-| Queens Quay E / Lower Jarvis St  | 41 | 48 |
-| Kewbeach Ave / Kenilworth Ave | 40 | 61 |
-| Alton Ave / Dundas St E (Greenwood Park) | 37 | 42 |
-| Hanna Ave / Liberty St | 35 | 35 |
-| Phoebe St / Spadina Ave | 33 | 33 |
-| Union Station | 32 | 43 |
+| Bremner Blvd / Rees St | 33 | 49 |
+| Toronto Inukshuk Park | 32 | 87 |
+| King St W / Portland St  | 31 | 31 |
+| Dundas St W / Yonge St | 30 | 31 |
+| York St / Queens Quay W | 30 | 57 |
+| Union Station | 25 | 43 |
+| Nelson St / Duncan St | 24 | 31 |
+| Front St W / Yonge St (Hockey Hall of Fame) | 23 | 47 |
+| 3220 Bloor St W | 23 | 39 |
+| Bay St / Albert St | 22 | 63 |
 
 ## 🏆 Top 10 Stations by Dock Availability
 | Station | Docks Available | Capacity |
 |---------|-----------------|----------|
-| Simcoe St / Pullan Pl | 77 | 79 |
-| Toronto Inukshuk Park | 55 | 87 |
-| Humber Bay Shores Park / Marine Parade Dr | 51 | 63 |
+| Simcoe St / Pullan Pl | 78 | 79 |
+| Humber Bay Shores Park / Marine Parade Dr | 56 | 63 |
+| Toronto Inukshuk Park | 52 | 87 |
+| Kewbeach Ave / Kenilworth Ave | 50 | 61 |
+| 144 Harrison St | 47 | 51 |
 | Cherry Beach | 47 | 49 |
-| 144 Harrison St | 46 | 51 |
-| Dundas St W / Crawford St | 43 | 46 |
-| 265 Armadale Ave | 43 | 45 |
-| 800 Fleet St (South) | 43 | 43 |
-| Bathurst St / Dundas St W | 41 | 41 |
-| 2700 Eglinton Ave W | 41 | 43 |
+| Frederick St / King St E | 46 | 47 |
+| King St E / Church St | 44 | 55 |
+| Fort York  Blvd / Capreol Ct | 43 | 47 |
+| Bay St / Albert St | 41 | 63 |
 
 ## 📊 Station Status Distribution
 | Status     | Number of Stations |
 |------------|-------------------:|
-| Empty      | 258 |
-| Full       | 39 |
-| Available  | 791 |
+| Empty      | 73 |
+| Full       | 12 |
+| Available  | 1006 |
 
 ## 📍 Bike Locations
 ![Bike Locations](docs/plots/location_plot.png)
@@ -79,8 +79,8 @@ The data is collected from the Toronto Bike Share GBFS API at a single point in 
 
 ### Statistical Notes
 - The distribution of bikes across stations follows a right-skewed distribution
-- The mean availability is 27.3% with a standard deviation of 29.9%
-- The system is currently operating at 30% capacity
+- The mean availability is 31.1% with a standard deviation of 22.8%
+- The system is currently operating at 31% capacity
 
 ## ℹ️ Data Source
 Data is sourced from the [Toronto Bike Share GBFS API](https://tor.publicbikesystem.net/ube/gbfs/v1/en/station_status)
@@ -130,8 +130,7 @@ Based on upcoming events and historical patterns, here are the predicted changes
 ### 📈 High Demand Predictions (Add Bikes)
 | Station | Predicted Increase | Event Impact | Associated Event |
 |---------|-------------------|--------------|------------------|
-| Simcoe St / Pullan Pl | +30% | Sports Event | Toronto Raptor discovers eating food before games actually helps you play well |
-| Toronto Inukshuk Park | +25% | Sports Event | Toronto Raptor discovers eating food before games actually helps you play well |
+| Simcoe St / Pullan Pl | +30% | Sports Event | Toronto Maple Leafs made Jim Hiller board a six-hour flight before firing him |
 
 ### 📉 No Low Demand Predictions
 No stations are predicted to have significantly decreased demand based on upcoming events.
@@ -139,10 +138,9 @@ No stations are predicted to have significantly decreased demand based on upcomi
 ### 📅 Upcoming Events Influencing Predictions
 | Event | Date | Description | Recommended Action |
 |-------|------|-------------|-------------------|
-| [Toronto Raptor discovers eating food before games actually helps you play well](https://www.blogto.com/sports_play/2026/12/toronto-raptors-player-meal-change-play/) | 2026-12-22 | The Toronto Raptors have won back-to-back games... | Increase bikes nearby |
-| [Fred VanVleet shares huge compliment to injury-riddled Toronto Raptors](https://www.blogto.com/sports_play/2026/12/vanvleet-compliment-injury-toronto-raptors/) | 2026-12-22 | Even though injuries have sidelined several of ... | Increase bikes nearby |
+| [Toronto Maple Leafs made Jim Hiller board a six-hour flight before firing him](https://www.blogto.com/sports_play/2026/12/fired-toronto-maple-leafs-coach-jim-hiller-flight/) | 2026-12-29 | Jim Hiller was a strange choice, and it didn't ... | Increase bikes nearby |
 
-*Last updated: 2026-12-21 23:24 (Toronto Time)*
+*Last updated: 2026-12-29 00:52 (Toronto Time)*
 *Model confidence: Based on historical patterns and upcoming events from multiple RSS feeds (Narcity Toronto, View The Vibe, YYZ Deals).*
-*Events analyzed: Toronto Raptor discovers eating food before games actually helps you play well, Fred VanVleet shares huge compliment to injury-riddled Toronto Raptors. Stations near events receive adjusted predictions.*
+*Events analyzed: Toronto Maple Leafs made Jim Hiller board a six-hour flight before firing him. Stations near events receive adjusted predictions.*
 
